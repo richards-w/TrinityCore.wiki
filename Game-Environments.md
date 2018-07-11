@@ -17,3 +17,17 @@ WotLK Play
 * * WorldDatabaseInfo: 127.0.0.1;3307
 * * CharacterDatabaseInfo: 127.0.0.1;3307
 * * WorldServerPort: 8084
+
+Legion Test
+* bnetserver.conf
+* *  BattlenetPort: 1119
+* *  LoginREST.Port: 8081
+* *  LoginDatabaseInfo: 127.0.0.1;3308
+* worldserver.conf
+* * WorldServerPort: 8087
+* * InstanceServerPort: 8088
+* * LoginDatabaseInfo: 127.0.0.1;3308
+* * WorldDatabaseInfo: 127.0.0.1;3308
+* * CharacterDatabaseInfo: 127.0.0.1;3308
+* * HotfixDatabaseInfo: 127.0.0.1;3308
+* * WorldServerPort: 8084
